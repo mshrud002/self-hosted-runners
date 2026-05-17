@@ -1,0 +1,2 @@
+github_token = "your-github-runner-registration-token"
+gitlab_token = "your-gitlab-runner-registration-token"

@@ -1,0 +1,17 @@
+# Default values for GitHub Actions Runner
+# You can override these in your terraform.tfvars via extra_values
+
+runnerDeployment:
+  spec:
+    template:
+      spec:
+        containers:
+          - name: runner
+            env:
+              - name: ACTIONS_RUNNER_HOOK_JOB_STARTED
+                value: ""
+              - name: ACTIONS_RUNNER_HOOK_JOB_COMPLETED
+                value: ""
+        nodeSelector: {}
+        tolerations: []
+        affinity: {}

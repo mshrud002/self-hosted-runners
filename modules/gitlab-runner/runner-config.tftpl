@@ -1,0 +1,15 @@
+[[runners]]
+  name = "runner-${ID}"
+  url  = "${gitlab_url}"
+  token = "${TOKEN}"
+  executor = "${executor}"
+  tags = "${tags}"
+  run_untagged = ${run_untagged}
+  protected = ${protected}
+  [runners.kubernetes]
+    namespace = "${kube_namespace}"
+    image = "${kube_image}"
+    cpu_limit = "${kube_cpu_limit}"
+    cpu_request = "${kube_cpu_request}"
+    memory_limit = "${kube_mem_limit}"
+    memory_request = "${kube_mem_request}"
